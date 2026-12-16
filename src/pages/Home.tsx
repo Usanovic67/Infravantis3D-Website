@@ -4,6 +4,12 @@ import { publicImage } from "../utils/publicImage";
 
 export default function Home() {
   return (
+    <>
+      <title>INFRAVANTIS 3D GmbH – 3D-Vermessung und BIM-Lösungen</title>
+      <meta
+        name="description"
+        content="INFRAVANTIS 3D GmbH bietet präzises 3D-Laserscanning, BIM-Modellierung und digitale Bestandsvermessung für Industrie, Architektur und Bauwesen."
+      />
     <main className="w-full min-w-0 overflow-x-clip bg-[#F6F4F0] text-[#111C29]">
       {/* Hero with dark-to-light gradient */}
 
@@ -11,9 +17,11 @@ export default function Home() {
 
         {/* Background image */}
         <div
+          role="img"
+          aria-label="3D-Laserscanning und digitale Vermessung"
           className="absolute inset-0"
           style={{
-            backgroundImage: `
+            backgroundImage:`
         linear-gradient(to right, rgba(11, 23, 34, 0.95) 0%, rgba(11, 23, 34, 0.65) 50%, rgba(11, 23, 34, 0.1) 100%),
         url("${import.meta.env.BASE_URL}images/infravantis-hero.png")
       `,
@@ -217,7 +225,8 @@ export default function Home() {
             </Link>
           </div>
         </div>
-      </section>
+            </section>
     </main>
+  </>
   );
 }

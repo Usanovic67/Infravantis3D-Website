@@ -29,6 +29,17 @@ const services = [
 
 export default function Leistungen() {
   return (
+    <>
+      <title>3D-Laserscanning und BIM-Modellierung | INFRAVANTIS 3D</title>
+      <meta
+        name="description"
+        content="INFRAVANTIS 3D bietet 3D-Laserscanning, digitale Bestandsvermessung, BIM-Modellierung und technische Bestandspläne für Industrie, Architektur und Bauwesen."
+      />
+      <link
+        rel="canonical"
+        href="https://infravantis3d.de/leistungen"
+      />
+
     <main className="bg-[#F8F7F4] text-[#102033]">
       <section className="mx-auto max-w-7xl px-6 pb-20 pt-16 md:px-10 md:pb-28 md:pt-24">
         <div className="mb-20 mt-30 max-w-6xl md:mb-24">
@@ -59,7 +70,7 @@ export default function Leistungen() {
               <div className="overflow-hidden rounded-xl bg-[#E8E7E2]">
                 <img
                   src={publicImage(service.image)}
-                  alt={service.title}
+                  alt={`${service.title} – ${service.description.slice(0, 100)}`}
                   className="aspect-[4/3] h-full w-full object-cover"
                   loading="lazy"
                 />
@@ -112,6 +123,7 @@ export default function Leistungen() {
           </a>
         </div>
       </section>
-    </main>
+      </main>
+    </>
   );
 }

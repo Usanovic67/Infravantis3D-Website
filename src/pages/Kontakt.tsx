@@ -37,8 +37,19 @@ export default function Kontakt() {
     }
   }
 
-  return (
-    <main className="bg-[#F8F7F4] text-[#102033]">
+    return (
+    <>
+      <title>Kontakt | INFRAVANTIS 3D GmbH – 3D-Vermessung</title>
+      <meta
+        name="description"
+        content="Kontaktieren Sie INFRAVANTIS 3D für 3D-Laserscanning, BIM-Modellierung und digitale Bestandsvermessung. Wir freuen uns auf Ihr Projekt."
+      />
+      <link
+        rel="canonical"
+        href="https://infravantis3d.de/kontakt"
+      />
+
+      <main className="bg-[#F8F7F4] text-[#102033]">
       <Reveal>
         <section className="mx-auto max-w-7xl px-6 py-20 md:px-10 md:py-28">
           <div className="mt-24 grid gap-12 md:grid-cols-[0.9fr_1.1fr] md:gap-12">
@@ -225,5 +236,6 @@ export default function Kontakt() {
         </section>
       </Reveal>
     </main>
+    </>
   );
 }

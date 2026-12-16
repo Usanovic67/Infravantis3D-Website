@@ -106,7 +106,18 @@ export default function Projekte() {
     );
   }
 
-  return (
+    return (
+    <>
+      <title>3D-Vermessung und BIM-Projekte | INFRAVANTIS 3D</title>
+      <meta
+        name="description"
+        content="Einblicke in Projekte von INFRAVANTIS 3D: 3D-Laserscanning, Scan-to-BIM, Stahlbau, TGA, Anlagenbau und digitale Bestandsdokumentation."
+      />
+      <link
+        rel="canonical"
+        href="https://infravantis3d.de/projekte"
+      />
+
     <main className="bg-[#F8F7F4] text-[#102033]">
       <section className="mx-auto max-w-7xl px-6 pb-20 pt-16 md:px-10 md:pb-28 md:pt-24 ">
         <div className="mb-10 mt-30 max-w-6xl md:mb-10">
@@ -135,7 +146,7 @@ export default function Projekte() {
             <Reveal>
               <ProjectImage
                 src={featuredProject.images[featuredIndex]}
-                alt={`${featuredProject.title} – Bild ${featuredIndex + 1}`}
+                alt={`3D-Laserscanning und digitale Bestandsvermessung – INFRAVANTIS 3D`}
                 className="h-auto w-full object-cover md:h-full"
               />
 
@@ -201,7 +212,7 @@ export default function Projekte() {
                     <div className="group relative mb-5 aspect-[4/3] overflow-hidden rounded-xl">
                       <ProjectImage
                         src={project.images[imageIndex]}
-                        alt={`${project.title} – Bild ${imageIndex + 1}`}
+                        alt={`${project.title} – 3D-Vermessung und digitale Bestandsdokumentation`}
                       />
                       {project.images.length > 1 && <button
                         type="button"
@@ -249,6 +260,7 @@ export default function Projekte() {
           </div>
         </section>
       </section>
-    </main>
+     </main>
+    </>
   );
 }
